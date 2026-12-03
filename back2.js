@@ -56,13 +56,14 @@ app.post("/info", (req, res) => {
 //criação de rota e verificação das variáveis
 app.post("/perguntas", async (req, res) => {
   console.log("Frango a passarinho");
-  const { btn1, btn2, btn3, btn4, btn5 } = req.body;
 
   try {
+    const { btn1, btn2, btn3, btn4, btn5 } = req.body;
+
     //função que embaralha as perguntas pro usuário
     function embaralharPerguntas() {
       //guarda o tamanho do array
-      let arr = ListaPerguntas.length;
+      let arr = getUsuario.rows.length;
       let i;
       //Retorna antes de embaralhar
       console.log(ListaPerguntas.map((p) => p.texto));
