@@ -63,14 +63,15 @@ app.post("/perguntas", async (req, res) => {
     //função que embaralha as perguntas pro usuário
     function embaralharPerguntas() {
       //guarda o tamanho do array
-      let arr = getUsuario.rows.length;
+      let array = getUsuario.rows.length;
       let i;
+      let ListaPerguntas = [];
       //Retorna antes de embaralhar
-      console.log(ListaPerguntas.map((p) => p.texto));
+      console.log(getUsuario.rows.length.map((p) => p.texto));
       //Algoritmo fisher-yates para embaralhar o array
-      for (i = 0; i < arr - 1; i++) {
+      for (i = 0; i < array - 1; i++) {
         //pega uma posição aleatória depois do índice i para o indice j embaralhar
-        const j = i + Math.floor(Math.random() * (arr - i));
+        const j = i + Math.floor(Math.random() * (array - i));
         //Faz o embaralhamento
         [ListaPerguntas[i], ListaPerguntas[j]] = [
           ListaPerguntas[j],
