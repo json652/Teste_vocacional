@@ -60,7 +60,10 @@ app.post("/perguntas", async (req, res) => {
   try {
     const { btn1, btn2, btn3, btn4, btn5 } = req.body;
 
-    //função que embaralha as perguntas pro usuário
+    let Perguntas = getUsuarios.rows;
+    console.log(Perguntas);
+
+    /* //função que embaralha as perguntas pro usuário
     function embaralharPerguntas() {
       //guarda o tamanho do array
       let array = getUsuario.rows.length;
@@ -85,7 +88,7 @@ app.post("/perguntas", async (req, res) => {
     console.log(Result.map((p) => p.texto));
     res.json(Result);
 
-    let mostrarPerguntas = () => {};
+    let mostrarPerguntas = () => {}; */
 
     //Log de teste para ver se a rota está funcionando
     console.log("Tangerina");
