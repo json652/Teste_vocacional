@@ -65,9 +65,9 @@ app.post("/perguntas", async (req, res) => {
       //guarda o tamanho do array
       let array = getUsuario.rows.length;
       let i;
-      let ListaPerguntas = [];
+      let ListaPerguntas = [getUsuario.rows];
       //Retorna antes de embaralhar
-      console.log(getUsuario.rows.length.map((p) => p.texto));
+      console.log(getUsuario.rows.map((p) => p.texto));
       //Algoritmo fisher-yates para embaralhar o array
       for (i = 0; i < array - 1; i++) {
         //pega uma posição aleatória depois do índice i para o indice j embaralhar

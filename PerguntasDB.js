@@ -25,6 +25,8 @@ export async function getUsuarios(ID) {
     `
     SELECT * FROM Perguntas
     WHERE ID = ?
+    ORDER BY RAND() 
+    LIMIT 5;
     `,
     [ID],
   );
