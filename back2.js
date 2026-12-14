@@ -60,7 +60,7 @@ app.post("/perguntas", async (req, res) => {
   try {
     const { btn1, btn2, btn3, btn4, btn5 } = req.body;
 
-    let Perguntas = getUsuarios.rows;
+    let Perguntas = getUsuarios().rows;
     console.log(Perguntas);
 
     /* //função que embaralha as perguntas pro usuário
